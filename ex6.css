@@ -1,0 +1,14 @@
+root {
+    --primary-color: #0070C0;
+}
+h2 { color: var(--primary-color); }
+span { color: var(--primary-color); }
+
+texte { width: 420px; }
+texte:first-letter { font-size: 2em; color: red; }
+texte:first-line { font-weight: bold; }
+
+p:lang(it) { font-style: italic; }
+
+note:before { content: "Avant - "; color: green; }
+note:after { content: " - Après"; color: purple; }

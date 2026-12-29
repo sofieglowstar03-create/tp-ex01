@@ -1,0 +1,18 @@
+a:link { color: blue; text-decoration: none; }
+a:visited { color: purple; }
+a:hover { color: orange; }
+a:active { color: red; }
+
+barre { background-color: green; width: 300px; }
+barre:hover {
+    background-color: orange;
+    height: 100px;
+}
+
+input:focus {
+    outline: 2px solid #00B0F0;
+}
+
+#news:target {
+    background-color: yellow;
+}

@@ -1,0 +1,13 @@
+.liste p:first-child { background-color: #ffeb99; }
+.liste p:last-child { font-weight: bold; }
+
+.liste p:nth-child(2) { color: orange; }
+.liste p:nth-last-child(2) { color: deeppink; }
+
+p:only-child {
+    border: 2px solid green;
+}
+p:empty {
+    border: 1px solid red;
+    min-height: 20px;
+}
